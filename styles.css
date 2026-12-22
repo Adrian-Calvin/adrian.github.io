@@ -1614,8 +1614,9 @@ button, input, textarea, select { font: inherit; color: inherit; }
 }
 
 @media (max-width: 900px) {
-  .hero-grid { grid-template-columns: 1fr; }
-  .hero-photo-wrap { justify-content: flex-start; }
+  .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+  .hero-photo-wrap { order: -1; justify-content: flex-start; }
+  .photo-frame { max-width: 148px; }
   .certifications-grid { grid-template-columns: 1fr; }
   .projects-grid.is-list .project-card { flex-direction: column; align-items: stretch; }
   .projects-grid.is-list .project-preview { width: 100%; min-width: 0; margin: 0; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; aspect-ratio: 16 / 10; }
@@ -1628,19 +1629,25 @@ button, input, textarea, select { font: inherit; color: inherit; }
   .cmd-kbd { display: none; }
   .cmd-trigger { padding: 8px; }
   .mobile-menu-btn { display: inline-flex; }
-  .projects-grid { grid-template-columns: 1fr; }
+  .hero { padding-top: 32px; padding-bottom: 48px; }
+  .status-pill { margin-bottom: 16px; }
+  .hero-cta-row { margin-bottom: 26px; }
+  .hero-meta { grid-template-columns: 1fr; gap: 14px; padding-top: 18px; }
+  .work-controls { width: 100%; flex-wrap: nowrap; }
+  .project-search-wrap { flex: 1; min-width: 0; }
   .project-search-wrap input,
-  .project-search-wrap input:focus { width: 200px; }
+  .project-search-wrap input:focus { width: 100%; }
+  .filter-bar { border: 0; background: transparent; padding: 0; border-radius: 0; gap: 8px; }
+  .filter-tab { border: 1px solid var(--border); background: var(--surface); padding: 6px 12px; font-size: 12.5px; }
+  .filter-tab[aria-selected="true"] { border-color: var(--accent); }
+  .projects-grid { grid-template-columns: 1fr; }
   .timeline-item { grid-template-columns: 1fr; gap: 8px; }
-  .hero-meta, .modal-facts, .form-row, .option-grid { grid-template-columns: 1fr; }
+  .modal-facts, .form-row, .option-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 520px) {
   .capabilities-grid { grid-template-columns: 1fr; }
   .email-card { flex-direction: column; align-items: flex-start; }
-  .project-search-wrap { width: 100%; }
-  .project-search-wrap input,
-  .project-search-wrap input:focus { width: 100%; }
 }
 
 /* Print Styles */
