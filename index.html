@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Adrian Calvin K A — Data Science Graduate & Data Analyst specializing in SQL, Power BI, Python, PostgreSQL, machine learning, and computer vision." />
+  <meta name="color-scheme" content="light dark" />
+  <title>Adrian Calvin K A — Data Science Graduate &amp; Data Analyst</title>
+
+  <!-- Inline theme initializer to prevent flash of wrong theme -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('portfolio_theme');
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved === 'light' || saved === 'dark' ? saved : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <!-- Subtle favicon SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2318181b'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' fill='%23fafaf9'%3EA%3C/text%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Reading Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Scroll to top">
+        <span class="brand-mark" id="brand-mark" aria-hidden="true">AC</span>
+        <img id="brand-avatar" class="brand-avatar" alt="" aria-hidden="true" hidden />
+        <span class="brand-name" id="brand-name">Adrian Calvin K A</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#work" class="nav-link" data-nav="work">Work</a>
+        <a href="#experience" class="nav-link" data-nav="experience">Experience</a>
+        <a href="#capabilities" class="nav-link" data-nav="capabilities">Capabilities</a>
+        <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cmd-trigger" id="open-cmd-btn" aria-haspopup="dialog" aria-controls="cmd-palette" title="Quick jump (Ctrl+K)">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <span class="cmd-trigger-text">Jump</span>
+          <kbd class="cmd-kbd">⌘K</kbd>
+        </button>
+
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch color theme" title="Toggle light / dark theme">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Panel -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#work" class="mobile-nav-link">Work</a>
+      <a href="#experience" class="mobile-nav-link">Experience</a>
+      <a href="#capabilities" class="mobile-nav-link">Capabilities</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+      <button type="button" class="mobile-nav-link mobile-cmd-link" id="mobile-open-cmd-btn">Quick Search (⌘K)</button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="top" aria-labelledby="hero-heading">
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="hero-grid-pattern"></div>
+        <div class="hero-spotlight" id="hero-spotlight"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill" id="hero-status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-availability">Open to Data Analyst &amp; AI opportunities</span>
+          </div>
+
+          <h1 class="hero-heading" id="hero-heading">
+            <span class="hero-name" id="hero-name">Adrian Calvin K A</span>
+            <span class="hero-role" id="hero-role">Data Science Graduate &amp; Data Analyst</span>
+          </h1>
+
+          <p class="hero-summary" id="hero-summary"></p>
+
+          <div class="focus-chips" id="hero-focus-chips" aria-label="Core focus areas"></div>
+
+          <div class="hero-cta-row">
+            <a href="#work" class="btn btn-primary">
+              <span>Explore projects</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in touch</a>
+          </div>
+
+          <dl class="hero-meta" aria-label="Quick profile facts">
+            <div class="hero-meta-item">
+              <dt>Based in</dt>
+              <dd id="hero-location"></dd>
+            </div>
+            <div class="hero-meta-item">
+              <dt>Focus</dt>
+              <dd id="hero-focus"></dd>
+            </div>
+            <div class="hero-meta-item">
+              <dt>Education</dt>
+              <dd id="hero-years"></dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-photo-wrap" id="hero-photo-wrap" aria-label="Profile photograph" hidden>
+          <div class="photo-frame" id="hero-photo-frame">
+            <img id="hero-photo-img" class="hero-photo-img" alt="Adrian Calvin K A portrait" hidden />
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section class="section section-bordered" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header section-header-split reveal">
+          <div>
+            <p class="section-eyebrow">Selected Work</p>
+            <h2 class="section-title" id="work-heading">Projects &amp; Research</h2>
+            <p class="section-description">
+              Academic research, computer vision systems, and end-to-end SQL &amp; Power BI analytics workflows.
+            </p>
+          </div>
+
+          <div class="work-controls">
+            <div class="project-search-wrap">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input type="search" id="project-search" placeholder="Search projects or skills..." aria-label="Search projects or skills" />
+            </div>
+
+            <div class="layout-toggle" role="group" aria-label="Project view layout">
+              <button type="button" class="layout-btn is-active" id="layout-grid-btn" aria-pressed="true" title="Grid view" aria-label="Grid view">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+              </button>
+              <button type="button" class="layout-btn" id="layout-list-btn" aria-pressed="false" title="List view" aria-label="List view">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-bar-row reveal">
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category" id="project-filters"></div>
+          <span class="mono-label" id="projects-count-label"></span>
+        </div>
+
+        <div class="projects-grid" id="projects-grid" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section section-bordered" id="experience" aria-labelledby="experience-heading">
+      <div class="container experience-layout">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Background</p>
+          <h2 class="section-title" id="experience-heading">Experience &amp; Education</h2>
+          <p class="section-description">
+            Internships in data analytics and machine learning, alongside academic foundations in Artificial Intelligence &amp; Data Science.
+          </p>
+        </div>
+
+        <div class="timeline" id="experience-list"></div>
+      </div>
+    </section>
+
+    <!-- Capabilities / Skills Section -->
+    <section class="section section-bordered" id="capabilities" aria-labelledby="capabilities-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Toolkit</p>
+          <h2 class="section-title" id="capabilities-heading">Capabilities &amp; Stack</h2>
+          <p class="section-description">
+            Languages, ML frameworks, and analytics tools used to turn raw data into actionable insights and predictive models.
+          </p>
+        </div>
+
+        <div class="capabilities-grid" id="capabilities-grid"></div>
+
+        <div class="certifications-panel reveal" id="certifications-section">
+          <div class="certifications-header">
+            <p class="section-eyebrow">Professional Development</p>
+            <h3 class="certifications-title">Certifications &amp; Continuous Learning</h3>
+          </div>
+          <div class="certifications-grid" id="certifications-grid"></div>
+          <p class="certifications-note">
+            Active participant in Data Science &amp; AI seminars, conferences, and ongoing online coursework.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-bordered" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="section-eyebrow">Get in touch</p>
+          <h2 class="section-title" id="contact-heading">Let’s build something thoughtful together.</h2>
+          <p class="section-description" id="contact-description">
+            Open to Data Analyst, AI/ML, and Data Science roles in Dubai and beyond. Feel free to reach out directly via email or social links.
+          </p>
+
+          <div class="social-links" id="social-links" aria-label="Social profiles"></div>
+
+          <p class="contact-disclosure">
+            My resume and other details such as academic proofs and supporting documents shall be shared upon request.
+          </p>
+        </div>
+
+        <div class="contact-details reveal" aria-label="Direct contact details">
+          <div class="email-card">
+            <div>
+              <span class="mono-label">DIRECT EMAIL</span>
+              <a class="email-link" id="contact-email-link" href="mailto:adriancalvin2004@gmail.com">adriancalvin2004@gmail.com</a>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" id="copy-email-btn">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>Copy</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy" id="footer-copy">&copy; 2026 Adrian Calvin K A. Built with clean HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-actions">
+        <button type="button" class="footer-link-btn" id="footer-cmd-btn">Command palette (⌘K)</button>
+        <a href="#top" class="back-to-top">
+          <span>Back to top</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel" tabindex="-1">
+      <div class="modal-header">
+        <div class="modal-meta">
+          <span class="badge" id="modal-category"></span>
+          <span class="mono-label" id="modal-year"></span>
+        </div>
+        <div class="modal-header-actions">
+          <button type="button" class="icon-btn icon-btn-sm" id="modal-prev-btn" aria-label="Previous project" title="Previous project (←)">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button type="button" class="icon-btn icon-btn-sm" id="modal-next-btn" aria-label="Next project" title="Next project (→)">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+          <button type="button" class="icon-btn" id="modal-close-btn" aria-label="Close case study">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-preview" id="modal-preview" aria-hidden="true"></div>
+        <h2 class="modal-title" id="modal-title"></h2>
+        <p class="modal-subtitle" id="modal-subtitle"></p>
+
+        <dl class="modal-facts" id="modal-facts"></dl>
+
+        <div class="modal-narrative" id="modal-narrative"></div>
+
+        <div class="modal-tags" id="modal-tags"></div>
+      </div>
+
+      <div class="modal-footer" id="modal-links"></div>
+    </div>
+  </div>
+
+  <!-- Keyboard Command Palette (Ctrl+K / Cmd+K) -->
+  <div class="cmd-backdrop" id="cmd-palette" role="dialog" aria-modal="true" aria-label="Quick command palette" hidden>
+    <div class="cmd-panel">
+      <div class="cmd-input-row">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="text" id="cmd-input" placeholder="Search projects, jump to a section, switch theme..." autocomplete="off" />
+        <kbd class="cmd-kbd">ESC</kbd>
+      </div>
+      <div class="cmd-results" id="cmd-results" role="listbox"></div>
+    </div>
+  </div>
+
+  <!-- Accessible Toast Notification -->
+  <div class="toast-region" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="data/portfolio.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
