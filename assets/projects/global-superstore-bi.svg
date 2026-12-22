@@ -1,0 +1,76 @@
+<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Global Superstore Power BI Dashboard illustration">
+  <defs>
+    <linearGradient id="biBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="biBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#biBg)"/>
+  <!-- Dashboard Frame -->
+  <rect x="34" y="28" width="572" height="344" rx="16" fill="#ffffff" stroke="#1d4ed8" stroke-opacity="0.18"/>
+  <!-- Top Bar -->
+  <rect x="34" y="28" width="572" height="44" rx="16" fill="#0f172a"/>
+  <rect x="34" y="56" width="572" height="16" fill="#0f172a"/>
+  <circle cx="58" cy="50" r="4.5" fill="#f59e0b"/>
+  <text x="74" y="54" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#f8fafc" letter-spacing="0.8">GLOBAL SUPERSTORE · POWER BI + POSTGRESQL</text>
+  <rect x="498" y="39" width="88" height="22" rx="11" fill="#1d4ed8"/>
+  <text x="542" y="54" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="10" font-weight="600" fill="#ffffff">SQL READY</text>
+
+  <!-- 3 KPI Cards -->
+  <g transform="translate(52, 88)">
+    <rect width="168" height="64" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="14" y="22" font-family="ui-monospace, monospace" font-size="9.5" fill="#64748b">TOTAL SALES</text>
+    <text x="14" y="47" font-family="ui-sans-serif, sans-serif" font-size="20" font-weight="700" fill="#0f172a">$12.6M</text>
+    <rect x="112" y="33" width="42" height="16" rx="8" fill="#dbeafe"/>
+    <text x="133" y="44" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#1d4ed8">+14%</text>
+  </g>
+  <g transform="translate(236, 88)">
+    <rect width="168" height="64" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="14" y="22" font-family="ui-monospace, monospace" font-size="9.5" fill="#64748b">NET PROFIT</text>
+    <text x="14" y="47" font-family="ui-sans-serif, sans-serif" font-size="20" font-weight="700" fill="#1d4ed8">$1.47M</text>
+    <rect x="112" y="33" width="42" height="16" rx="8" fill="#dcfce7"/>
+    <text x="133" y="44" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#047857">11.6%</text>
+  </g>
+  <g transform="translate(420, 88)">
+    <rect width="168" height="64" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="14" y="22" font-family="ui-monospace, monospace" font-size="9.5" fill="#64748b">SEGMENTS</text>
+    <text x="14" y="47" font-family="ui-sans-serif, sans-serif" font-size="20" font-weight="700" fill="#0f172a">3 Core</text>
+    <text x="112" y="45" font-family="ui-monospace, monospace" font-size="9.5" fill="#64748b">51K rows</text>
+  </g>
+
+  <!-- Left Chart: Regional Sales Bars -->
+  <rect x="52" y="168" width="290" height="186" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="68" y="190" font-family="ui-sans-serif, sans-serif" font-size="11.5" font-weight="700" fill="#1e293b">Sales &amp; Profit by Region</text>
+  <line x1="68" y1="322" x2="324" y2="322" stroke="#cbd5e1"/>
+  <rect x="82" y="224" width="28" height="98" rx="4" fill="url(#biBar)"/>
+  <rect x="130" y="246" width="28" height="76" rx="4" fill="#60a5fa"/>
+  <rect x="178" y="212" width="28" height="110" rx="4" fill="url(#biBar)"/>
+  <rect x="226" y="262" width="28" height="60" rx="4" fill="#93c5fd"/>
+  <rect x="274" y="236" width="28" height="86" rx="4" fill="url(#biBar)"/>
+  <text x="96" y="338" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#64748b">APAC</text>
+  <text x="144" y="338" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#64748b">EU</text>
+  <text x="192" y="338" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#64748b">US</text>
+  <text x="240" y="338" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#64748b">LATAM</text>
+  <text x="288" y="338" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#64748b">EMEA</text>
+
+  <!-- Right Chart: Global Footprint & Category Mix -->
+  <rect x="358" y="168" width="230" height="186" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="374" y="190" font-family="ui-sans-serif, sans-serif" font-size="11.5" font-weight="700" fill="#1e293b">Category Share</text>
+  <!-- Donut Chart -->
+  <circle cx="436" cy="264" r="46" fill="none" stroke="#e2e8f0" stroke-width="16"/>
+  <circle cx="436" cy="264" r="46" fill="none" stroke="#1d4ed8" stroke-width="16" stroke-dasharray="140 289" transform="rotate(-90 436 264)"/>
+  <circle cx="436" cy="264" r="46" fill="none" stroke="#60a5fa" stroke-width="16" stroke-dasharray="85 289" stroke-dashoffset="-140" transform="rotate(-90 436 264)"/>
+  <circle cx="436" cy="264" r="46" fill="none" stroke="#f59e0b" stroke-width="16" stroke-dasharray="64 289" stroke-dashoffset="-225" transform="rotate(-90 436 264)"/>
+  <text x="436" y="268" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="13" font-weight="700" fill="#0f172a">36%</text>
+  <!-- Legend -->
+  <circle cx="504" cy="240" r="4.5" fill="#1d4ed8"/>
+  <text x="514" y="243" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#334155">Tech</text>
+  <circle cx="504" cy="264" r="4.5" fill="#60a5fa"/>
+  <text x="514" y="267" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#334155">Furniture</text>
+  <circle cx="504" cy="288" r="4.5" fill="#f59e0b"/>
+  <text x="514" y="291" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#334155">Supplies</text>
+</svg>
