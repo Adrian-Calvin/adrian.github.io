@@ -1,0 +1,64 @@
+<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Self-Evaluating Hybrid RAG Engine illustration">
+  <defs>
+    <linearGradient id="ragBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="ragAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#ragBg)"/>
+  <rect x="34" y="28" width="572" height="344" rx="16" fill="#0f172a" stroke="#334155"/>
+
+  <!-- Header -->
+  <text x="58" y="64" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#f87171" letter-spacing="0.9">HYBRID RAG + CLAIM VERIFICATION PIPELINE</text>
+  <rect x="468" y="47" width="116" height="24" rx="12" fill="#064e3b" stroke="#10b981" stroke-opacity="0.6"/>
+  <text x="526" y="63" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#34d399">FAITHFUL: 100%</text>
+
+  <!-- Left Column: Dual Retrieval -->
+  <rect x="58" y="92" width="150" height="68" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.55"/>
+  <text x="133" y="118" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#38bdf8">BM25 SPARSE</text>
+  <text x="133" y="138" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#cbd5e1">Exact Keyword Match</text>
+
+  <rect x="58" y="182" width="150" height="68" rx="10" fill="#1e293b" stroke="#a78bfa" stroke-opacity="0.55"/>
+  <text x="133" y="208" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#c4b5fd">DENSE VECTOR</text>
+  <text x="133" y="228" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#cbd5e1">Semantic Similarity</text>
+
+  <!-- Connector arrows into RRF -->
+  <path d="M208 126 L246 164" stroke="#64748b" stroke-width="2" fill="none"/>
+  <path d="M208 216 L246 178" stroke="#64748b" stroke-width="2" fill="none"/>
+
+  <!-- Center: RRF Fusion -->
+  <rect x="246" y="128" width="132" height="86" rx="12" fill="#1e293b" stroke="#f97316" stroke-width="1.6"/>
+  <text x="312" y="158" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#fb923c">RRF FUSION</text>
+  <text x="312" y="178" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#f8fafc">1 / (60 + rank)</text>
+  <text x="312" y="198" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#94a3b8">Top-K Grounded Context</text>
+
+  <!-- Arrow to Generator & Verifier -->
+  <path d="M378 171 H414" stroke="#64748b" stroke-width="2" fill="none"/>
+
+  <!-- Right Column: Grounded LLM + Verifier -->
+  <rect x="414" y="92" width="170" height="72" rx="10" fill="#1e293b" stroke="#f87171" stroke-opacity="0.6"/>
+  <text x="499" y="118" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#fca5a5">GROUNDED LLM</text>
+  <text x="499" y="138" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#cbd5e1">Inline [chunk_id] Citations</text>
+
+  <path d="M499 164 V182" stroke="#64748b" stroke-width="2" fill="none"/>
+
+  <rect x="414" y="182" width="170" height="68" rx="10" fill="#064e3b" stroke="#10b981" stroke-opacity="0.7"/>
+  <text x="499" y="208" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#34d399">CLAIM VERIFIER</text>
+  <text x="499" y="228" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#ecfdf5">Flags Unsupported Claims</text>
+
+  <!-- Bottom Security & Eval Strip -->
+  <rect x="58" y="278" width="526" height="66" rx="10" fill="#020617" stroke="#1e293b"/>
+  <text x="76" y="303" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#94a3b8">EVALUATION &amp; SECURITY CONTROLS</text>
+  <rect x="76" y="314" width="116" height="20" rx="5" fill="#1e293b"/>
+  <text x="134" y="328" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#38bdf8">BM25 vs Vector vs RRF</text>
+  <rect x="202" y="314" width="124" height="20" rx="5" fill="#1e293b"/>
+  <text x="264" y="328" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#fbbf24">Prompt Delimiter Guard</text>
+  <rect x="336" y="314" width="110" height="20" rx="5" fill="#1e293b"/>
+  <text x="391" y="328" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#f87171">Rate Limit + No Pickle</text>
+  <rect x="456" y="314" width="112" height="20" rx="5" fill="#1e293b"/>
+  <text x="512" y="328" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#34d399">10/10 Pytest Passing</text>
+</svg>

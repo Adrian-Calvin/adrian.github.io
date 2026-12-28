@@ -1,0 +1,49 @@
+<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Osteoarthritis Detection Research illustration">
+  <defs>
+    <linearGradient id="medBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <radialGradient id="oaHeat" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#0ea5e9" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#medBg)"/>
+  <rect x="34" y="28" width="572" height="344" rx="16" fill="#0f172a" stroke="#334155"/>
+
+  <!-- Left: Clinical Radiograph Viewer -->
+  <rect x="56" y="52" width="256" height="296" rx="12" fill="#020617" stroke="#1e293b"/>
+  <!-- Femur & Tibia Stylized X-Ray -->
+  <path d="M150 76 L156 164 C156 184 138 192 146 202 C164 210 204 210 222 202 C230 192 212 184 212 164 L218 76 Z" fill="#cbd5e1" fill-opacity="0.22" stroke="#94a3b8" stroke-width="1.8"/>
+  <path d="M142 222 C162 214 206 214 226 222 C232 232 214 240 214 256 L220 326 L148 326 L154 256 C154 240 136 232 142 222 Z" fill="#cbd5e1" fill-opacity="0.2" stroke="#94a3b8" stroke-width="1.8"/>
+  <!-- AI Attention Heatmap on Joint Space -->
+  <ellipse cx="184" cy="212" rx="64" ry="34" fill="url(#oaHeat)"/>
+  <rect x="130" y="184" width="108" height="56" rx="8" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="184" y="340" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#38bdf8">JOINT SPACE ATTENTION ROI</text>
+
+  <!-- Right: Diagnostic ML Output -->
+  <text x="338" y="80" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#38bdf8" letter-spacing="0.8">OSTEOARTHRITIS ML PIPELINE</text>
+
+  <rect x="338" y="100" width="242" height="82" rx="12" fill="#1e293b"/>
+  <text x="358" y="126" font-family="ui-monospace, monospace" font-size="10" fill="#94a3b8">DIAGNOSTIC IMPROVEMENT</text>
+  <text x="358" y="162" font-family="ui-sans-serif, sans-serif" font-size="30" font-weight="700" fill="#34d399">+25%</text>
+  <text x="448" y="158" font-family="ui-sans-serif, sans-serif" font-size="12" fill="#cbd5e1">Accuracy gain</text>
+
+  <!-- Feature / Severity Bars -->
+  <rect x="338" y="198" width="242" height="150" rx="12" fill="#1e293b"/>
+  <text x="356" y="222" font-family="ui-sans-serif, sans-serif" font-size="11.5" font-weight="600" fill="#f8fafc">Model Confidence Breakdown</text>
+
+  <text x="356" y="248" font-family="ui-monospace, monospace" font-size="9.5" fill="#cbd5e1">Joint Space Narrowing</text>
+  <rect x="356" y="256" width="204" height="8" rx="4" fill="#0f172a"/>
+  <rect x="356" y="256" width="174" height="8" rx="4" fill="#38bdf8"/>
+
+  <text x="356" y="284" font-family="ui-monospace, monospace" font-size="9.5" fill="#cbd5e1">Predictive Scoring</text>
+  <rect x="356" y="292" width="204" height="8" rx="4" fill="#0f172a"/>
+  <rect x="356" y="292" width="188" height="8" rx="4" fill="#34d399"/>
+
+  <text x="356" y="320" font-family="ui-monospace, monospace" font-size="9.5" fill="#cbd5e1">Clinical Validation</text>
+  <rect x="356" y="328" width="204" height="8" rx="4" fill="#0f172a"/>
+  <rect x="356" y="328" width="160" height="8" rx="4" fill="#818cf8"/>
+</svg>

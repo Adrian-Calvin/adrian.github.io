@@ -1,0 +1,68 @@
+<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Inter-Sign Language Conversion CNNs illustration">
+  <defs>
+    <linearGradient id="cnnBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#cnnBg)"/>
+  <rect x="34" y="28" width="572" height="344" rx="16" fill="#ffffff" fill-opacity="0.94" stroke="#047857" stroke-opacity="0.2"/>
+
+  <!-- Left: Vision Detection Frame with Hand Gesture & Keypoints -->
+  <rect x="58" y="54" width="248" height="292" rx="12" fill="#06281e"/>
+  <!-- Corner Brackets -->
+  <path d="M84 96 V80 H100 M264 80 H280 V96 M84 294 V310 H100 M264 310 H280 V294" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Stylized Hand Silhouette -->
+  <path d="M156 266 L150 212 C148 198 158 190 164 198 L168 136 C168 124 182 124 182 136 L184 182 L190 120 C191 108 206 108 206 120 L206 182 L214 130 C216 118 230 120 229 132 L222 188 L234 152 C238 142 250 148 246 158 L230 218 C226 244 214 266 200 266 Z" fill="#10b981" fill-opacity="0.24" stroke="#34d399" stroke-width="2"/>
+  <!-- Skeleton Keypoint Lines & Nodes -->
+  <g stroke="#6ee7b7" stroke-width="1.5" stroke-opacity="0.75">
+    <line x1="184" y1="240" x2="175" y2="136"/>
+    <line x1="188" y1="240" x2="198" y2="120"/>
+    <line x1="194" y1="240" x2="221" y2="131"/>
+    <line x1="200" y1="240" x2="240" y2="155"/>
+    <line x1="176" y1="240" x2="158" y2="202"/>
+  </g>
+  <g fill="#34d399">
+    <circle cx="175" cy="136" r="4"/>
+    <circle cx="198" cy="120" r="4"/>
+    <circle cx="221" cy="131" r="4"/>
+    <circle cx="240" cy="155" r="4"/>
+    <circle cx="158" cy="202" r="4"/>
+    <circle cx="188" cy="240" r="5"/>
+  </g>
+  <rect x="76" y="316" width="128" height="20" rx="6" fill="#047857"/>
+  <text x="140" y="330" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#ecfdf5">CNN GESTURE ROI</text>
+
+  <!-- Right: CNN Feature Extraction Pipeline -->
+  <text x="332" y="74" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#047857" letter-spacing="0.8">CONVOLUTIONAL LAYERS</text>
+
+  <!-- Conv Layer Stacks -->
+  <g transform="translate(332, 98)">
+    <rect x="0" y="18" width="44" height="92" rx="6" fill="#a7f3d0" stroke="#047857" stroke-opacity="0.35"/>
+    <rect x="8" y="10" width="44" height="92" rx="6" fill="#6ee7b7" stroke="#047857" stroke-opacity="0.35"/>
+    <rect x="16" y="2" width="44" height="92" rx="6" fill="#34d399" stroke="#047857" stroke-opacity="0.45"/>
+    <text x="38" y="128" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#475569">CONV2D</text>
+
+    <path d="M70 54 H96" stroke="#047857" stroke-width="2" stroke-dasharray="3 3"/>
+
+    <rect x="104" y="26" width="36" height="72" rx="6" fill="#6ee7b7" stroke="#047857" stroke-opacity="0.4"/>
+    <rect x="112" y="18" width="36" height="72" rx="6" fill="#10b981" stroke="#047857" stroke-opacity="0.45"/>
+    <text x="130" y="128" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#475569">POOL</text>
+
+    <path d="M158 54 H184" stroke="#047857" stroke-width="2" stroke-dasharray="3 3"/>
+
+    <rect x="192" y="16" width="56" height="80" rx="10" fill="#064e3b"/>
+    <text x="220" y="50" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="22" font-weight="700" fill="#34d399">92%</text>
+    <text x="220" y="72" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#d1fae5">ACCURACY</text>
+    <text x="220" y="128" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#475569">SOFTMAX</text>
+  </g>
+
+  <!-- Translation Output Card -->
+  <rect x="332" y="252" width="248" height="94" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="350" y="276" font-family="ui-monospace, monospace" font-size="9.5" fill="#64748b">ISSN: 2395-3470 · TRANSLATION OUTPUT</text>
+  <rect x="350" y="290" width="96" height="36" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-opacity="0.4"/>
+  <text x="398" y="313" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="13" font-weight="700" fill="#065f46">"HELLO"</text>
+  <path d="M458 308 H482" stroke="#047857" stroke-width="2" stroke-linecap="round"/>
+  <rect x="492" y="290" width="70" height="36" rx="8" fill="#047857"/>
+  <text x="527" y="313" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#ffffff">TEXT</text>
+</svg>
