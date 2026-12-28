@@ -44,6 +44,27 @@ window.DEFAULT_PORTFOLIO = {
   },
   projects: [
     {
+      id: "hybrid-rag-eval",
+      title: "Self-Evaluating Hybrid RAG Engine",
+      category: "LLM & Applied AI",
+      year: "2026",
+      role: "AI Systems Developer",
+      outcome: "Claim-verified RAG + RRF",
+      summary:
+        "Built a production-hardened, cost-free Retrieval-Augmented Generation engine combining BM25 and dense vector search via Reciprocal Rank Fusion (RRF), with inline citations, claim-level faithfulness verification, and an automated evaluation benchmark.",
+      tags: ["Python", "FastAPI", "Streamlit", "RAG & LLMs"],
+      theme: "rose",
+      image: "assets/projects/hybrid-rag-eval.svg",
+      problem:
+        "Standard RAG chatbots often miss exact keyword matches, hallucinate unsupported facts, and lack automated evaluation or deployment security controls.",
+      approach:
+        "Combined BM25 and dense vector search using Reciprocal Rank Fusion (k=60), enforced [chunk_id] inline citations, built a post-generation claim verifier and evaluation harness, and added prompt-injection delimiter isolation, rate limiting, and pickle-free JSON/NumPy persistence.",
+      result:
+        "Delivered an end-to-end FastAPI + Streamlit RAG system supporting Gemini, local Ollama, and offline mode, verified with a 10-test pytest suite covering security, retrieval, and claim faithfulness.",
+      liveUrl: "",
+      sourceUrl: "",
+    },
+    {
       id: "diabetic-retinopathy-densenet",
       title: "Diabetic Retinopathy Detection using DenseNet-121",
       category: "Deep Learning",
