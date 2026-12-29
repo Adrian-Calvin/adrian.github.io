@@ -9,9 +9,5 @@ A fast, accessible, read-only static portfolio showcasing Data Science, AI/ML re
 - `assets/projects/` — Custom SVG project illustrations
 - `_headers` — Security headers for Cloudflare Pages / Netlify
 
-## Adding Your Portrait Photo
-1. Save your photo as `assets/photo.jpg` (or `.png`).
-2. Set `photo: "assets/photo.jpg"` inside `data/portfolio.js`.
 
-## Deploying (Free)
-Upload this folder to **Cloudflare Pages** (Drag & Drop) or **GitHub Pages**.
+
