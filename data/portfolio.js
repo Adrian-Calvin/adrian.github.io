@@ -44,6 +44,27 @@ window.DEFAULT_PORTFOLIO = {
   },
   projects: [
     {
+      id: "geo-sensor-quant",
+      title: "Geospatial & Sensor Signal Pipeline",
+      category: "Data Engineering & Quant",
+      year: "2026",
+      role: "Data & Quant Developer",
+      outcome: "DuckDB ETL + Hypothesis Test",
+      summary:
+        "Built an end-to-end ETL and quantitative research pipeline ingesting USGS earthquake events and Open-Meteo hourly air-quality/weather feeds across 10 global stations into DuckDB SQL marts, with anomaly detection and an interactive Streamlit map.",
+      tags: ["Python", "DuckDB", "SQL", "Streamlit"],
+      theme: "cobalt",
+      image: "assets/projects/geo-sensor-quant.svg",
+      problem:
+        "Testing whether seismic events correlate with atmospheric sensor anomalies requires unifying asynchronous geospatial catalogs and hourly time-series feeds with strict data quality and statistical rigor.",
+      approach:
+        "Engineered a bronze/silver/gold DuckDB warehouse with range validation, deduplication, and gap interpolation, applied rolling median/MAD robust z-score anomaly detection, and ran Haversine 500 km spatial-temporal joins with Fisher exact and permutation tests.",
+      result:
+        "Deployed a live Streamlit geospatial dashboard reporting an honest null result (Fisher p=1.0, permutation p=0.14 over a 60-day window) backed by modular SQL marts and pytest validation.",
+      liveUrl: "https://geo-sensor-quant-2cbhnsdtydr2bpgrmx5teh.streamlit.app/",
+      sourceUrl: "",
+    },
+    {
       id: "hybrid-rag-eval",
       title: "Self-Evaluating Hybrid RAG Engine",
       category: "LLM & Applied AI",
