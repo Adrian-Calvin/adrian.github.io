@@ -61,7 +61,7 @@ window.DEFAULT_PORTFOLIO = {
         "Engineered a bronze/silver/gold DuckDB warehouse with range validation, deduplication, and gap interpolation, applied rolling median/MAD robust z-score anomaly detection, and ran Haversine 500 km spatial-temporal joins with Fisher exact and permutation tests.",
       result:
         "Deployed a live Streamlit geospatial dashboard reporting an honest null result (Fisher p=1.0, permutation p=0.14 over a 60-day window) backed by modular SQL marts and pytest validation.",
-      liveUrl: "https://geo-sensor-quant-2cbhnsdtydr2bpgrmx5teh.streamlit.app/",
+      liveUrl: "",
       sourceUrl: "",
     },
     {
